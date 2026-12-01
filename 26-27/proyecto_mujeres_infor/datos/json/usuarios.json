@@ -1,12 +1,12 @@
 {
     "usuarios":[
-    {
+    {   "id": 1,
         "usuario": "ana",
         "clave": "$2y$10$bkf8yv7XTx3SaOxSotpTe.MS629Nnz4b1lP/adL/ybdbpvQnZyN7W"
     }
     ,
     {
-
+        "id": 2,
         "usuario": "blas",
         "clave": "$2y$10$ks7htMVfppQNzyZQFqwCFuK7VRPvOqURKXp8arRAB82EF8SGdLNqy"
     }

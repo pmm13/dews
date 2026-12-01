@@ -3,25 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Publicar perfil</title>
+    <title>Publicar Perfil</title>
 </head>
 <body>
+    
+    <h1>Publicar Perfiles</h1>
     <?php if($error){
         echo "<p>$error</p>";
     }
     ?>
-    <h1>Publicar Perfiles</h1>
-    <form action="" method="post">
+    <form action="" method="post" enctype="multipart/form-data">
         <input type="hidden" name="csrf" value="<?= htmlspecialchars($csrf) ?>">
 
         <label>Foto</label><br><br>
-        <input type="file" name="foto"><br><br>
+        <input type="file" name="foto" id="foto"><br><br>
 
         <label>Nombre</label><br><br>
         <input type="text" name="nombre"><br><br>
         
         <label>Descripcion</label><br><br>
-        <textarea name="descripcion" rows="7" cols="70"></textarea><br><br>
+        <textarea name="descripcion" rows="10" cols="100"></textarea><br><br>
 
         <button name='publicar'>Publicar</button>
     </form>

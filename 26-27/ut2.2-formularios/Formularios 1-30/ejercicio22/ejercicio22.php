@@ -1,5 +1,7 @@
 <?php
     if($_SERVER["REQUEST_METHOD"] === "POST"){
+        echo "_FILES: ";
+        var_dump($_FILES);
         if (isset($_FILES["archivo"]) && $_FILES["archivo"]["error"] === UPLOAD_ERR_OK){
             $ruta = $_FILES["archivo"]["tmp_name"];
             $archivo = $_FILES["archivo"]["name"];
@@ -8,7 +10,7 @@
             $extension = pathinfo($archivo, PATHINFO_EXTENSION);
             if($extension === "txt" || $extension === "pdf" ){
                 if($size < 1024){
-                    $id = uniqid() .".txt";
+                    $id = uniqid().'.'.$extension;
                     $destino = __DIR__ . '/subidas/' . $archivo;
 
                     if(!is_dir(__DIR__ . '/subidas')){

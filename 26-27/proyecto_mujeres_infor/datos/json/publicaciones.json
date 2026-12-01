@@ -1,0 +1,17 @@
+[
+    {
+        "nombre": "Ada Lovelace",
+        "descripcion": "Condesa de Lovelace Londres, 10 de diciembre de 1815 hasta 27 de noviembre de 1852, registrada al nacer como Augusta Ada Byron y conocida habitualmente como Ada Lovelace, fue una matemática y escritora británica, célebre sobre todo por su trabajo acerca de la computadora mecánica de uso general de Charles Babbage, la denominada máquina analítica. Fue la primera en reconocer que la máquina tenía aplicaciones más allá del cálculo puro y en haber publicado lo que se reconoce hoy como el primer algoritmo destinado a ser procesado por una máquina, por lo que se le considera como la primera programadora de ordenadores, aunque no existen pruebas documentales de tales afirmaciones.\r\n\r\n",
+        "imagen": "\/datos\/imagen\/6af083499b679.png"
+    },
+    {
+        "nombre": "Henrietta Swan Leavitt",
+        "descripcion": "Se graduó a los 24 años en lo que ahora es el Radcliffe College. Trabajó como voluntaria al año siguiente en el Observatorio del Harvard College y se une al grupo de las calculadoras (computers), un grupo de mujeres dedicadas a la producción de datos astronómicos en Harvard; su labor es fundamental en el descubrimiento de las Estrellas variables Cefeidas, del cual sus superiores eran Edward Pickering y Edwin Hubble, que se llevaron inicialmente todo el mérito.\r\n",
+        "imagen": "\/datos\/imagen\/6af08449590a9.jpg"
+    },
+    {
+        "nombre": "Ángela Ruiz Robles",
+        "descripcion": "Ángela Ruiz Robles (Villamanín, León, 28 de marzo de 1895-Ferrol, La Coruña, 27 de octubre de 1975) fue una maestra, escritora e inventora española. Fue la inventora de una enciclopedia mecánica que bien podría considerarse como el primer libro electrónico de la historia, adelantándose en veinte años al dispositivo diseñado en 1971 por el estadounidense Michael Hart y en más de medio siglo a los actuales e-books.",
+        "imagen": "\/datos\/imagen\/6af0873b5fc1d.jpg"
+    }
+]
